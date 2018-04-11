@@ -19,6 +19,7 @@
 1. [Redux](Redux)
 1. [Actions](Actions)
 1. [Fetch Async Data](Fetch-Async-Data)
+1. [Filters Components](Filters-Components)
 
 #### How to Run the App
 
