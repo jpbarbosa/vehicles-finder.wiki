@@ -17,6 +17,8 @@
 1. [House Cleaning and CSS](House-Cleaning-and-CSS)
 1. [Vehicles](Vehicles)
 1. [Redux](Redux)
+1. [Actions](Actions)
+1. [Fetch Async Data](Fetch-Async-Data)
 
 #### How to Run the App
 
