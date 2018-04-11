@@ -20,6 +20,7 @@
 1. [Actions](Actions)
 1. [Fetch Async Data](Fetch-Async-Data)
 1. [Filters Components](Filters-Components)
+1. [Filters Actions and Reducers](Filters-Actions-and-Reducers)
 
 #### How to Run the App
 
