@@ -3,6 +3,7 @@
 ```bash
 mkdir ./src/actions
 mkdir ./src/components
+mkdir ./src/data
 mkdir ./src/reducers
 mkdir ./src/styles
 

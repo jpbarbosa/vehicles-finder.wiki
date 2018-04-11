@@ -1,3 +1,37 @@
+##### Create sample static data
+
+```bash
+nano ./src/data/static.js
+```
+
+```javascript
+export default {
+  vehicles: [
+    {
+      _id: 1,
+      make: { name: 'Fiat' },
+      model: { name: 'Punto' },
+      version: { name: 'Super' },
+      photos: [],
+    },
+    {
+      _id: 2,
+      make: { name: 'Honda' },
+      model: { name: 'HR-V' },
+      version: { name: 'Mega' },
+      photos: [],
+    },
+    {
+      _id: 3,
+      make: { name: 'Hyundai' },
+      model: { name: 'HB20' },
+      version: { name: 'Blaster' },
+      photos: [],
+    },
+  ],
+};
+```
+
 ##### Create Vehicles List component with static data
 
 ```bash
@@ -6,36 +40,10 @@ nano ./src/components/VehiclesList.js
 
 ```javascript
 import React, { Component } from 'react';
+import staticData from '../data/static';
 import Vehicle from './Vehicle';
 
 class VehiclesList extends Component {
-
-  state = {
-    vehicles: [
-      {
-        _id: 1,
-        make: { name: 'Fiat' },
-        model: { name: 'Punto' },
-        version: { name: 'Super' },
-        photos: [],
-      },
-      {
-        _id: 1,
-        make: { name: 'Honda' },
-        model: { name: 'HR-V' },
-        version: { name: 'Mega' },
-        photos: [],
-      },
-      {
-        _id: 1,
-        make: { name: 'Hyundai' },
-        model: { name: 'HB20' },
-        version: { name: 'Blaster' },
-        photos: [],
-      },
-    ]
-  }
-
   render() {
     return (
       <div className="VehiclesList">
@@ -60,9 +68,11 @@ nano ./src/components/Vehicle.js
 import React, { Component } from 'react';
 
 class Vehicle extends Component {
-
   render() {
     const { vehicle } = this.props;
+    const photo = vehicle.photos.length ?
+      vehicle.photos[0].url :
+      'http://via.placeholder.com/240x180';
     return (
       <div className="Vehicle">
         <img src={vehicle.photos[0].url} alt={vehicle.make.name} />

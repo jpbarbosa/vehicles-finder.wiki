@@ -13,9 +13,10 @@
 
 #### Step-by-Step Tutorial
 
-1. [Setup](Setup.md)
-1. [House Cleaning and CSS](House-Cleaning-and-CSS.md)
-1. [Vehicles](Vehicles.md)
+1. [Setup](Setup)
+1. [House Cleaning and CSS](House-Cleaning-and-CSS)
+1. [Vehicles](Vehicles)
+1. [Redux](Redux)
 
 #### How to Run the App
 
