@@ -13,8 +13,9 @@
 
 #### Step-by-Step Tutorial
 
-1. [Setup](https://github.com/jp7internet/laravel-apz/wiki/Setup)
-1. [House Cleaning and CSS](https://github.com/jp7internet/laravel-apz/wiki/House-Cleaning-and-CSS)
+1. [Setup](Setup.md)
+1. [House Cleaning and CSS](House-Cleaning-and-CSS.md)
+1. [Vehicles](Vehicles.md)
 
 #### How to Run the App
 
