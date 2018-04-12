@@ -57,6 +57,10 @@ export default (state = INITIAL_STATE, action) => {
 
 ##### Combine filters reducers
 
+```bash
+nano ./src/reducers/index.js
+```
+
 ```diff
 import { combineReducers } from 'redux';
 + import filters from './filters';
@@ -76,8 +80,8 @@ nano ./src/components/Filters.js
 
 ```diff
 import React, { Component } from 'react';
-+ import { connect } from 'react-redux';
 - import staticData from '../data/filters';
++ import { connect } from 'react-redux';
 import FilterSelect from './FilterSelect';
 + import { fetchFilters } from '../actions/filters';
 + import _ from 'lodash';
@@ -97,13 +101,10 @@ class Filters extends Component {
   }
 
   render() {
-+    const { filters, values } = this.props;
-+    if (!filters) {
-+      return <div>Loading...</div>
-+    }
-    return (
-      ...
-    )
+-   const filters = staticData;
++   const filters = this.props.filters;
+    const values = this.state.values;
+    ...
   }
 }
 
@@ -118,8 +119,8 @@ class Filters extends Component {
 + })(Filters);
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

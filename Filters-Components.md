@@ -140,8 +140,7 @@ class App extends Component {
   render() {
     <div>
       <header>
-        <img src={logo} alt="Vehicles Finder" />
-        <h1>Vehicles Finder</h1>
+        ...
       </header>
 +     <Filters />
       <VehiclesList />
@@ -152,8 +151,8 @@ class App extends Component {
 export default App;
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

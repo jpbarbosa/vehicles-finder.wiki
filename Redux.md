@@ -15,6 +15,7 @@ import registerServiceWorker from './registerServiceWorker';
 
 + const store = createStore(reducers);
 
+- ReactDOM.render(<App />, document.getElementById('root'));
 + ReactDOM.render(
 +   <Provider store={store}>
 +     <App />
@@ -31,11 +32,10 @@ nano ./src/reducers/vehicles.js
 ```
 
 ```javascript
-import staticData from '../data/static';
+import staticData from '../data/vehicles';
 
 const INITIAL_STATE = {
   all: [],
-  loading: false,
 };
 
 export default (state = INITIAL_STATE, action) => {
@@ -74,6 +74,7 @@ class VehiclesList extends Component {
   render() {
     return (
       <div className="VehiclesList">
+-       {staticData.vehicles.map(vehicle => (
 +       {this.props.vehicles.map(vehicle => (
           <Vehicle vehicle={vehicle} key={vehicle._id} />
         ))}
@@ -86,11 +87,12 @@ class VehiclesList extends Component {
 +   vehicles: state.vehicles,
 + });
 
+- export default VehiclesList;
 + export default connect(mapStateToProps)(VehiclesList);
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

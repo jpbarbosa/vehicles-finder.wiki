@@ -1,4 +1,4 @@
-##### Create actions types constants for vehicles and future filters actions
+##### Create actions types constants for vehicles and future filters
 
 ```bash
 nano ./src/actions/types.js
@@ -17,10 +17,8 @@ nano ./src/actions/vehicles.js
 ```
 
 ```javascript
-import {
-  FETCH_VEHICLES,
-} from './types';
 import staticData from '../data/static';
+import { FETCH_VEHICLES } from './types';
 
 export const fetchVehicles = () => (
   {
@@ -37,16 +35,15 @@ nano ./src/reducers/vehicles.js
 ```
 
 ```diff
-- import staticData from '../data/static';
-+ import {
-+   FETCH_VEHICLES,
-+ } from '../actions/types';
+- import staticData from '../data/vehicles';
++ import { FETCH_VEHICLES } from '../actions/types';
 
 const INITIAL_STATE = {
   all: [],
 };
 
 export default (state = INITIAL_STATE, action) => {
+- return staticData.vehicles;
 + switch (action.type) {
 +   case FETCH_VEHICLES:
 +     return {
@@ -91,14 +88,16 @@ class VehiclesList extends Component {
 }
 
 const mapStateToProps = state => ({
+- vehicles: state.vehicles,
 + vehicles: state.vehicles.all,
 });
 
+- export default connect(mapStateToProps)(VehiclesList);
 + export default connect(mapStateToProps, { fetchVehicles })(VehiclesList);
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

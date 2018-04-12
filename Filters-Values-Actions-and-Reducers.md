@@ -5,7 +5,6 @@ nano ./src/actions/filtersValues.js
 ```
 
 ```javascript
-import axios from 'axios';
 import { SET_FILTER_VALUE } from './types';
 
 export const setFilterValue = (name, value) => (
@@ -55,6 +54,10 @@ export default (state = INITIAL_STATE, action) => {
 
 ##### Combine filters values reducers
 
+```bash
+nano ./src/reducers/index.js
+```
+
 ```diff
 import { combineReducers } from 'redux';
 import filters from './filters';
@@ -103,13 +106,13 @@ componentWillMount() {
 +  }
 
   handleChange = (e) => {
--    this.setState({
--      values: {
--        ...this.state.values,
--        [e.target.name]: e.target.value
--      }
--    });
-+    this.props.setFilterValue(e.target.name, e.target.value);
+-   this.setState({
+-     values: {
+-       ...this.state.values,
+-       [e.target.name]: e.target.value
+-     }
+-   });
++   this.props.setFilterValue(e.target.name, e.target.value);
   }
 
   render() {
@@ -126,8 +129,8 @@ componentWillMount() {
 const mapStateToProps = (state) => {
   return {
     filters: state.filters.options,
-+   values: state.filtersValues
-+ };
++   values: state.filtersValues,
+  };
 }
 
 export default connect(mapStateToProps, {
@@ -136,8 +139,8 @@ export default connect(mapStateToProps, {
 })(Filters);
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

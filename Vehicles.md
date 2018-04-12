@@ -1,7 +1,7 @@
 ##### Create sample static data
 
 ```bash
-nano ./src/data/static.js
+nano ./src/data/vehicles.js
 ```
 
 ```javascript
@@ -40,14 +40,14 @@ nano ./src/components/VehiclesList.js
 
 ```javascript
 import React, { Component } from 'react';
-import staticData from '../data/static';
+import staticData from '../data/vehicles';
 import Vehicle from './Vehicle';
 
 class VehiclesList extends Component {
   render() {
     return (
       <div className="VehiclesList">
-        {this.state.vehicles.map(vehicle => (
+        {staticData.vehicles.map(vehicle => (
           <Vehicle vehicle={vehicle} key={vehicle._id} />
         ))}
       </div>
@@ -69,17 +69,17 @@ import React, { Component } from 'react';
 
 class Vehicle extends Component {
   render() {
-    const { vehicle } = this.props;
-    const photo = vehicle.photos.length ?
-      vehicle.photos[0].url :
+    const { make, model, version, photos } = this.props.vehicle;
+    const photo = photos.length ?
+      photos[0].url :
       'http://via.placeholder.com/240x180';
     return (
       <div className="Vehicle">
-        <img src={vehicle.photos[0].url} alt={vehicle.make.name} />
+        <img src={photo} alt={make.name} />
         <div>
-          <b>{vehicle.make.name} {vehicle.model.name}</b>
+          <b>{make.name} {model.name}</b>
         </div>
-        <div>{vehicle.version.name}</div>
+        <div>{version.name}</div>
       </div>
     );
   }
@@ -103,10 +103,7 @@ import '../styles/App.css';
 class App extends Component {
   render() {
     <div>
-      <header>
-        <img src={logo} alt="Vehicles Finder" />
-        <h1>Vehicles Finder</h1>
-      </header>
+      <header>...</header>
 +     <VehiclesList />
     </div>
   }
@@ -115,8 +112,8 @@ class App extends Component {
 export default App;
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```

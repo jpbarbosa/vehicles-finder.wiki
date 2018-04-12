@@ -8,12 +8,12 @@ nano ./src/components/VehiclesList.js
 import React, { Component } from 'react';
 import { connect } from 'react-redux';
 + import _ from 'lodash';
-import Vehicle from './Vehicle';
 import { fetchVehicles } from '../actions/vehicles';
+import Vehicle from './Vehicle';
 
 class VehicleList extends Component {
 
-  componentDidMount() {
+  componentWillMount() {
     this.props.fetchVehicles();
   }
 
@@ -35,14 +35,11 @@ const mapStateToProps = state => (
   }
 );
 
-export default connect(mapStateToProps, {
-  fetchVehicles,
-+ setFilterValue,
-})(VehicleList);
+...
 ```
 
-##### Restart the app and check if everything is fine
+##### Open the app and check if everything is fine
 
 ```bash
-yarn start
+open http://localhost:3000/
 ```
