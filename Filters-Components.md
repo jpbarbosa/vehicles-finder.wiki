@@ -6,28 +6,21 @@ nano ./src/data/filters.js
 
 ```javascript
 export default {
-  filters: {
-    makes: [
-      { _id: 1, slug: 'fiat', name: 'Fiat' },
-      { _id: 2, slug: 'honda', name: 'Honda' },
-      { _id: 3, slug: 'hyundai', name: 'Hyundai' },
-    ],
-    models: [
-      { _id: 1, slug: 'punto', name: 'Punto' },
-      { _id: 2, slug: 'hrv', name: 'HR-V' },
-      { _id: 3, slug: 'hb20', name: 'HB20' },
-    ],
-    colors: [
-      { _id: 1, slug: 'prata', name: 'Prata' },
-      { _id: 2, slug: 'marrom', name: 'Marrom' },
-      { _id: 3, slug: 'verde', name: 'Verde' },
-    ],
-  },
-  values: {
-    make: '',
-    model: '',
-    color: '',
-  }
+  makes: [
+    { _id: 1, slug: 'fiat', name: 'Fiat' },
+    { _id: 2, slug: 'honda', name: 'Honda' },
+    { _id: 3, slug: 'hyundai', name: 'Hyundai' },
+  ],
+  models: [
+    { _id: 1, slug: 'punto', name: 'Punto' },
+    { _id: 2, slug: 'hrv', name: 'HR-V' },
+    { _id: 3, slug: 'hb20', name: 'HB20' },
+  ],
+  colors: [
+    { _id: 1, slug: 'prata', name: 'Prata' },
+    { _id: 2, slug: 'marrom', name: 'Marrom' },
+    { _id: 3, slug: 'verde', name: 'Verde' },
+  ],
 };
 ```
 
@@ -64,7 +57,6 @@ class Filters extends Component {
   render() {
     const filters = staticData;
     const values = this.state.values;
-    const { filters, values } = staticData;
     if (!filters) {
       return <div>Loading...</div>
     }
@@ -131,7 +123,7 @@ class FilterSelect extends Component {
 export default FilterSelect;
 ```
 
-##### Add Vehicles List to the App component
+##### Add Filters to the App component
 
 ```bash
 nano ./src/components/App.js
