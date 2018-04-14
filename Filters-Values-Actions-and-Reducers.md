@@ -83,7 +83,7 @@ import { connect } from 'react-redux';
 import FilterSelect from './FilterSelect';
 import { fetchFilters } from '../actions/filters';
 + import { setFilterValue } from '../actions/filtersValues';
-import _ from 'lodash';
++ import _ from 'lodash';
 
 class Filters extends Component {
 
