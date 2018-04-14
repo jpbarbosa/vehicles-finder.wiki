@@ -102,10 +102,12 @@ import '../styles/App.css';
 
 class App extends Component {
   render() {
-    <div>
-      <header>...</header>
-+     <VehiclesList />
-    </div>
+    return (
+      <div>
+        <header>...</header>
++       <VehiclesList />
+      </div>
+    );
   }
 );
 
