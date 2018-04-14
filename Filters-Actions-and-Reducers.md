@@ -114,6 +114,7 @@ class Filters extends Component {
 +   };
 + }
 
+- export default Filters;
 + export default connect(mapStateToProps, {
 +   fetchFilters,
 + })(Filters);
