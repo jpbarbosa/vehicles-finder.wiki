@@ -80,10 +80,10 @@ nano ./src/components/Filters.js
 ```diff
 import React, { Component } from 'react';
 import { connect } from 'react-redux';
++ import _ from 'lodash';
 import FilterSelect from './FilterSelect';
 import { fetchFilters } from '../actions/filters';
 + import { setFilterValue } from '../actions/filtersValues';
-+ import _ from 'lodash';
 
 class Filters extends Component {
 
