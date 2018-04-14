@@ -84,7 +84,6 @@ import React, { Component } from 'react';
 + import { connect } from 'react-redux';
 import FilterSelect from './FilterSelect';
 + import { fetchFilters } from '../actions/filters';
-+ import _ from 'lodash';
 
 class Filters extends Component {
 
