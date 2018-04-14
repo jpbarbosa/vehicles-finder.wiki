@@ -5,8 +5,8 @@ nano ./src/actions/vehicles.js
 ```
 
 ```diff
-+ import axios from 'axios';
 - import staticData from '../data/vehicles';
++ import axios from 'axios';
 import { FETCH_VEHICLES } from './types';
 
 + const API = 'https://localhost:8080/';
