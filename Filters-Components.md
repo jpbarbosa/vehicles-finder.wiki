@@ -156,3 +156,5 @@ export default App;
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Filters Actions and Reducers](Filters-Actions-and-Reducers)

@@ -124,3 +124,5 @@ class Filters extends Component {
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Filters Values Actions and Reducers](Filters-Values-Actions-and-Reducers)

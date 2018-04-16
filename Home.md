@@ -23,7 +23,3 @@
 1. [Filters Actions and Reducers](Filters-Actions-and-Reducers)
 1. [Filters Values Actions and Reducers](Filters-Values-Actions-and-Reducers)
 1. [Connect Vehicles to Filters](Connect-Vehicles-to-Filters)
-
-#### How to Run the App
-
-[Getting Started](https://github.com/jp7internet/vehicles-finder/wiki/Run-the-App)

@@ -61,3 +61,5 @@ import registerServiceWorker from './registerServiceWorker';
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Filters Components](Filters-Components)

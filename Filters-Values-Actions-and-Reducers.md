@@ -144,3 +144,5 @@ export default connect(mapStateToProps, {
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Connect Vehicles to Filters](Connect-Vehicles-to-Filters)

@@ -48,3 +48,5 @@ nano .eslintrc
   }
 }
 ```
+
+##### Next step: [House Cleaning and CSS](House-Cleaning-and-CSS)

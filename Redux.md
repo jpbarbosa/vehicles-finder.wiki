@@ -96,3 +96,5 @@ class VehiclesList extends Component {
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Actions](Actions)

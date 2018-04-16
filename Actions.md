@@ -101,3 +101,5 @@ const mapStateToProps = state => ({
 ```bash
 open http://localhost:3000/
 ```
+
+##### Next step: [Fetch Async Data](Fetch-Async-Data)
