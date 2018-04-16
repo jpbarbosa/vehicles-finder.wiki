@@ -64,7 +64,7 @@ export default combineReducers({
 nano ./src/components/VehiclesList.js
 ```
 
-```javascript
+```diff
 import React, { Component } from 'react';
 - import staticData from '../data/static';
 + import { connect } from 'react-redux';
