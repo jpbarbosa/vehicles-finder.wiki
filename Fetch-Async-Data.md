@@ -1,3 +1,9 @@
+##### Create env file to store external API path
+
+```bash
+echo "REACT_APP_API=https://localhost:8080" > ./.env.local
+```
+
 ##### Modify vehicles actions to fetch async data from an API
 
 ```bash
@@ -9,8 +15,6 @@ nano ./src/actions/vehicles.js
 + import axios from 'axios';
 import { FETCH_VEHICLES } from './types';
 
-+ const API = 'https://localhost:8080/';
-
 - export const fetchVehicles = () => (
 -   {
 -     type: FETCH_VEHICLES,
@@ -19,7 +23,7 @@ import { FETCH_VEHICLES } from './types';
 - );
 + export const fetchVehicles = (params = {}) => (
 +   (dispatch) => {
-+     axios.get(`${API}public/cars/search`, {
++     axios.get(`${process.env.REACT_APP_API}/public/cars/search`, {
 +       params: {
 +         ...params,
 +         brand: 'grupo-sinal',
@@ -56,9 +60,10 @@ import registerServiceWorker from './registerServiceWorker';
 ...
 ```
 
-##### Open the app and check if everything is fine
+##### Restart the app and open it to check if everything is fine
 
 ```bash
+yarn start
 open http://localhost:3000/
 ```
 
