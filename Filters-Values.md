@@ -116,6 +116,8 @@ componentWillMount() {
   }
 
   render() {
+-   const filters = this.props.filters;
+-   const values = this.state.values;
 +   const { filters, values } = this.props;
     if (!filters) {
       return <div>Loading...</div>
