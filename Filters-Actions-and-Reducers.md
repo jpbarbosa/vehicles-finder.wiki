@@ -123,4 +123,4 @@ class Filters extends Component {
 open http://localhost:3000/
 ```
 
-##### Next step: [Filters Values Actions and Reducers](Filters-Values-Actions-and-Reducers)
+##### Next step: [Filters Values](Filters-Values)
